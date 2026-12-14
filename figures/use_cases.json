@@ -1,0 +1,552 @@
+[
+  {
+    "n": 1,
+    "title": "Build the foundation: Geo base twin",
+    "group": "din",
+    "ref": "DIN SPEC 91607, Table 8, pp. 69–71",
+    "file": "uc-01.png",
+    "label": "1",
+    "order": 0,
+    "sub": false,
+    "role": "Platform: the base the other use cases build on"
+  },
+  {
+    "n": 2,
+    "title": "Integrated neighbourhood development",
+    "group": "din",
+    "ref": "DIN SPEC 91607, Table 9, pp. 71–73",
+    "file": "uc-02.png",
+    "label": "2",
+    "order": 2,
+    "sub": false
+  },
+  {
+    "n": 3,
+    "title": "Digital building approval",
+    "group": "din",
+    "ref": "DIN SPEC 91607, Table 10, pp. 73–76",
+    "file": "uc-03.png",
+    "label": "3",
+    "order": 3,
+    "sub": false
+  },
+  {
+    "n": 4,
+    "title": "Digital participation",
+    "group": "din",
+    "ref": "DIN SPEC 91607, Table 11, pp. 76–79",
+    "file": "uc-04.png",
+    "label": "4",
+    "order": 5,
+    "sub": false,
+    "role": "Cross-cutting: a service the other use cases use"
+  },
+  {
+    "n": 5,
+    "title": "Management of infrastructures for municipal services of general interest",
+    "group": "din",
+    "ref": "DIN SPEC 91607, Table 12, pp. 79–81",
+    "file": "uc-05.png",
+    "label": "5",
+    "order": 6,
+    "sub": false
+  },
+  {
+    "n": 6,
+    "title": "Climate-resilient transformation of municipalities",
+    "group": "din",
+    "ref": "DIN SPEC 91607, Table 13, pp. 81–83",
+    "file": "uc-06.png",
+    "label": "6",
+    "order": 7,
+    "sub": false
+  },
+  {
+    "n": 7,
+    "title": "Energy management",
+    "group": "din",
+    "ref": "DIN SPEC 91607, Table 14, pp. 83–86",
+    "file": "uc-07.png",
+    "label": "7",
+    "order": 9,
+    "sub": false
+  },
+  {
+    "n": 8,
+    "title": "Disaster management",
+    "group": "din",
+    "ref": "DIN SPEC 91607, Table 15, pp. 86–88",
+    "file": "uc-08.png",
+    "label": "8",
+    "order": 12,
+    "sub": false
+  },
+  {
+    "n": 9,
+    "title": "Traffic planning and traffic management",
+    "group": "din",
+    "ref": "DIN SPEC 91607, Table 16, pp. 88–89",
+    "file": "uc-09.png",
+    "label": "9",
+    "order": 13,
+    "sub": false
+  },
+  {
+    "n": 10,
+    "k": 1,
+    "title": "Saint John, Airdrie and Montréal: Building retrofit prioritization for building portfolios",
+    "group": "example",
+    "ref": "Canadian example, DIN SPEC 91607 Table 7 structure",
+    "file": "uc-10.png"
+  },
+  {
+    "n": 11,
+    "k": 2,
+    "title": "Saint John: Residential demand response and electrification impacts on the distribution grid",
+    "group": "example",
+    "ref": "Canadian example, DIN SPEC 91607 Table 7 structure",
+    "file": "uc-11.png"
+  },
+  {
+    "n": 12,
+    "k": 3,
+    "title": "Shediac: Industrial park microgrid for tenant resilience and municipal revenue",
+    "group": "example",
+    "ref": "Canadian example, DIN SPEC 91607 Table 7 structure",
+    "file": "uc-12.png"
+  },
+  {
+    "n": 13,
+    "k": 4,
+    "title": "Montréal: District energy system planning for a new neighbourhood",
+    "group": "example",
+    "ref": "Canadian example, DIN SPEC 91607 Table 7 structure",
+    "file": "uc-13.png"
+  },
+  {
+    "n": 14,
+    "k": 5,
+    "title": "Québec City: City-wide building-stock baseline and net-zero renovation scenarios",
+    "group": "example",
+    "ref": "Canadian example, DIN SPEC 91607 Table 7 structure",
+    "file": "uc-14.png"
+  },
+  {
+    "n": 15,
+    "k": 6,
+    "title": "Calgary: Climate impact of housing growth and urban form (middle housing)",
+    "group": "example",
+    "ref": "Canadian example, DIN SPEC 91607 Table 7 structure",
+    "file": "uc-15.png"
+  },
+  {
+    "n": 17,
+    "title": "Municipal fleet electrification and depot charging",
+    "group": "proposed",
+    "ref": "Proposed use case, DIN SPEC 91607 Table 7 structure",
+    "file": "uc-17.png",
+    "label": "7a",
+    "order": 10,
+    "sub": true
+  },
+  {
+    "n": 18,
+    "title": "Electricity grid, storage and demand-flexibility operation",
+    "group": "literature",
+    "ref": "Found in 54 reviews; DIN SPEC 91607 Table 7 structure",
+    "file": "uc-18.png",
+    "kg": "kg-18.png",
+    "kg_desc": "A distribution feeder linked to the substations, meters, DER and buildings it serves, with the forecasts, prices and demand-response events used to operate it.",
+    "din_overlap": "DIN SPEC 91607 §9.4.7 Energy management lists grids, generation and storage among its data (Table 14, DIN SPEC 91607, p. 85) and covers analysis, planning, simulation and monitoring of the energy system, but states that \"the actual control and regulation of ongoing operations (or crisis situations) in terms of load management and predictive maintenance is the responsibility of the operators’ specialist systems (e.g. grid operators, energy suppliers)\"; the UDT only \"potentially supports\" them (DIN SPEC 91607, p. 84). §9.4.5 mentions monitoring and predicting the load on technical infrastructures for predictive maintenance in general terms (DIN SPEC 91607, p. 79); neither covers load forecasting, demand response, flexibility aggregation, storage scheduling or local energy trading.",
+    "evidence": [
+      {
+        "citekey": "yessef2025digital",
+        "page": "p. 5544",
+        "quote": "Using digital twins, grid operators can practice scenario planning and optimize systems, as well as even do predictive maintenance, in a virtual world so that nothing affects live work.",
+        "supports": "Grid operators use twins for scenario planning and predictive maintenance without affecting live operations."
+      },
+      {
+        "citekey": "jalilzadeh2026comprehensive",
+        "page": "p. 15",
+        "quote": "DTs enable this coordination by forecasting flexibility availability and simulating aggregated impacts on feeder voltages and transformer loading [3,29].",
+        "supports": "Twins forecast flexibility and simulate its effect on feeder voltage and transformer loading."
+      },
+      {
+        "citekey": "kim2025digital",
+        "page": "p. 26",
+        "quote": "the DT can automatically precool or preheat spaces and curtail nonessential loads in response to utility signals [174]",
+        "supports": "Building twins pre-cool, pre-heat and curtail loads in response to utility signals."
+      },
+      {
+        "citekey": "jaramillo2026feederaware",
+        "page": "p. 11",
+        "quote": "a cyber-physical representation of an asset, feeder, or district that is updated with live or periodically synchronized data and is used not only for visualization, but for state estimation, prediction, supervision, or closed-loop control.",
+        "supports": "Operational twins of feeders and districts support state estimation, prediction, supervision or control."
+      },
+      {
+        "citekey": "kang2026scaling",
+        "page": "p. 5",
+        "quote": "battery status diagnosis aims to improve the battery safety and lifespan through temperature field prediction, deterioration status monitoring and early detection of internal defects [54–56].",
+        "supports": "Battery twins monitor temperature and deterioration to detect defects early."
+      },
+      {
+        "citekey": "paule2026digital",
+        "page": "p. 11",
+        "quote": "for the local energy markets and energy communities, the DTs can be utilized for the price formation in the local energy markets",
+        "supports": "District twins support price formation in local energy markets and energy communities."
+      }
+    ],
+    "reviews": 54,
+    "category": "Electricity grid, storage and demand-flexibility operation",
+    "label": "7b",
+    "order": 11,
+    "sub": true
+  },
+  {
+    "n": 19,
+    "title": "Carbon accounting from twin data: embodied carbon and circular flows",
+    "group": "literature",
+    "ref": "Found in 38 reviews; DIN SPEC 91607 Table 7 structure",
+    "file": "uc-19.png",
+    "kg": "kg-19.png",
+    "kg_desc": "Embodied and operational carbon, material stock and waste flows linked to buildings and projects, each figure tagged with the accounting basis that decides where it goes in the net-zero inventory.",
+    "din_overlap": "DIN SPEC 91607 touches this only in part: 9.4.7 Energy management lists life cycle assessment indicators such as GHG emissions among its measures (p. 85), 9.4.5 Municipal infrastructure covers material flow optimization only as waste collection logistics, e.g. bin emptying frequencies (p. 79), and 9.4.6 names climate neutrality as the goal (p. 81). None covers embodied carbon of construction, material stock and reuse, consumption-based emissions or the accounting basis of each figure.",
+    "evidence": [
+      {
+        "citekey": "cevallossierra2025future",
+        "page": "p. 16",
+        "quote": "Smart cities will need urban digital twins to support decarbonization policies, using advanced control and management systems for emissions accounting.",
+        "supports": "Urban twins can support decarbonization policy through emissions accounting."
+      },
+      {
+        "citekey": "li2024datadriven",
+        "page": "p. 15",
+        "quote": "3D technologies such as BIM and 3D GIS, as well as digital twins of cities and buildings, can be used for monitoring carbon emissions, simulating carbon reduction, and achieving NZCCs.",
+        "supports": "City and building twins are used to monitor carbon emissions and simulate reductions toward net-zero targets."
+      },
+      {
+        "citekey": "dong2026digital",
+        "page": "p. 17",
+        "quote": "real-time sustainability monitoring, lifecycle environmental assessment, material tracking to support circular economy principles, and carbon performance management across asset lifecycles",
+        "supports": "Twins support lifecycle assessment, material tracking for the circular economy and lifecycle carbon management."
+      },
+      {
+        "citekey": "habe2025explainable",
+        "page": "p. 6",
+        "quote": "In the large-panel housing case, the DT-driven retrofit planning avoids building demolition (and the associated waste), preserving the embodied carbon of the existing structure while upgrading its performance",
+        "supports": "Twin-based retrofit planning can avoid demolition and preserve embodied carbon."
+      },
+      {
+        "citekey": "geremicca2024searching",
+        "page": "p. 6",
+        "quote": "DTs can capture real-world data streams, providing valuable insights into urban resource flows, energy consumption patterns, and environmental impacts.",
+        "supports": "Twins capture data on urban resource flows, energy use and environmental impacts (urban metabolism)."
+      },
+      {
+        "citekey": "wang2023digitala",
+        "page": "p. 4",
+        "quote": "DTs are combined with sensors and data collectors, and are mainly used for the evaluation of carbon emissions and the planning of waste management",
+        "supports": "Twins with sensors are used to evaluate carbon emissions and plan waste management."
+      }
+    ],
+    "reviews": 38,
+    "category": "Carbon accounting, decarbonisation and circular resource flows",
+    "label": "10a",
+    "order": 15,
+    "sub": true
+  },
+  {
+    "n": 20,
+    "title": "Integrated city operations and performance dashboards",
+    "group": "literature",
+    "ref": "Found in 36 reviews; DIN SPEC 91607 Table 7 structure",
+    "file": "uc-20.png",
+    "kg": "kg-20.png",
+    "kg_desc": "A shared, map-based picture of city services that combines live operational data with agreed performance indicators, alerts and responses.",
+    "din_overlap": "DIN SPEC 91607 names cockpits that harmonize IoT data \"to display statuses and trends\" (p. 10), lists dashboards as the representation for statistics, time series, status data and indicators for \"integrated reporting and/or monitoring\" (Table 2, p. 42), and asks for dashboards as an output inside single use cases (geo base twin p. 70, neighbourhood indicators p. 73, energy management p. 85), performance and target indicators of infrastructures (p. 80) and a digital situation picture for incident command in disasters (p. 87). It has no use case for a standing cross-department operations view or city-wide KPI monitoring: it names no indicator set, alert thresholds, escalation between services or operator roles.",
+    "evidence": [
+      {
+        "citekey": "liu2025digital",
+        "page": "p. 14",
+        "quote": "it not only breaks down the data isolation, but also realizes cross-departmental (e. g., departments of transportation, energy, water system, etc.) data sharing and collaboration.",
+        "supports": "City-level twins break down data silos and enable data sharing across transportation, energy and water departments."
+      },
+      {
+        "citekey": "nizamani2025ethical",
+        "page": "p. 9",
+        "quote": "UDTs connect urban subsystems such as transportation, utilities, and energy, facilitating cross-sectoral analysis and coordinated management",
+        "supports": "Twins connect transport, utilities and energy for cross-sectoral analysis and coordinated management."
+      },
+      {
+        "citekey": "grigg2025digital",
+        "page": "p. 12",
+        "quote": "Digital twin of the enterprise with data analytics and visualization through dashboards and communication links.",
+        "supports": "Twins with analytics and dashboards are used at the enterprise level."
+      },
+      {
+        "citekey": "yang2022digital",
+        "page": "p. 11",
+        "quote": "the information resources in various fields of the city and the results of artificial intelligence are visually analyzed to provide intelligent analysis support for users and better urban operation applications for city managers",
+        "supports": "City twins visually analyse cross-sector data and AI results for city managers' operations."
+      },
+      {
+        "citekey": "chen2025unveiling",
+        "page": "p. 762",
+        "quote": "Urban performance indicators are established to measure critical aspects such as energy efficiency, transportation effectiveness, and environmental quality.",
+        "supports": "Twins compute urban performance indicators such as energy efficiency, transport effectiveness and environmental quality."
+      },
+      {
+        "citekey": "elagamy2024comprehensive",
+        "page": "p. 16",
+        "quote": "Real-time Monitoring: Integrating sensors and IoT devices with digital twins provides real-time data on urban processes like traffic flow, energy consumption, and air quality.",
+        "supports": "Sensor-fed twins give real-time data on traffic flow, energy consumption and air quality."
+      }
+    ],
+    "reviews": 36,
+    "category": "Integrated city operations and performance monitoring",
+    "label": "1a",
+    "order": 1,
+    "sub": true,
+    "role": "Platform: shared operations picture and KPIs"
+  },
+  {
+    "n": 21,
+    "title": "City-wide policy and strategy simulation",
+    "group": "literature",
+    "ref": "Found in 23 reviews; DIN SPEC 91607 Table 7 structure",
+    "file": "uc-21.png",
+    "kg": "kg-21.png",
+    "kg_desc": "A policy option tested on the whole city: linked models run it on the geo base twin, population and networks, and score it against a baseline on city indicators.",
+    "din_overlap": "DIN SPEC 91607 §9.4.2 simulates development and planning scenarios (e.g. population forecasts, road relocation) but only at neighbourhood scale (DIN SPEC 91607, pp. 71–73); elsewhere in §9.4 city-wide scenarios appear only within one domain: climate impacts and countermeasures (§9.4.6, p. 81), medium- and long-term energy planning and crisis scenarios (§9.4.7, p. 84), disaster scenarios (§9.4.8, p. 86) and traffic planning and action scenarios (§9.4.9, p. 88). None covers cross-sector appraisal of a policy for the whole city, its socio-economic and distributional effects, or agent-based and system-dynamics modelling of how people respond.",
+    "evidence": [
+      {
+        "citekey": "dritsas2025big",
+        "page": "p. 10",
+        "quote": "enabling planners to evaluate the systemic impact of policy changes, infrastructure investments, or emergency interventions before implementation",
+        "supports": "City-scale simulation tests the systemic impact of policies and investments before implementation."
+      },
+      {
+        "citekey": "elmazi2026buildings",
+        "page": "p. 10",
+        "quote": "BIM can test alternative policies by simulating transportation flows, resource use, and environmental dynamics under different regulatory assumptions",
+        "supports": "Policies are tested by simulating transport flows, resource use and environmental dynamics under different regulatory assumptions."
+      },
+      {
+        "citekey": "mylonas2021digital",
+        "page": "p. 143234",
+        "quote": "a city-scale Digital Twin prototype is presented as a means to aid policy making to tackle four important urban area issues: congestion, air pollution, growth management, and the limited capacity of the local energy infrastructure",
+        "supports": "A city-scale twin supports policy on congestion, air pollution, growth and energy-infrastructure capacity."
+      },
+      {
+        "citekey": "weil2023urban",
+        "page": "p. 11",
+        "quote": "simulate effective, well-informed and participated planning processes, but also to forecast both behavior and reactions to structural changes and policy measures implementations",
+        "supports": "Behavioural models forecast how people react to policy measures, within participatory planning."
+      },
+      {
+        "citekey": "syed2026agentic",
+        "page": "p. 17",
+        "quote": "Pairing digital twins with agentic reasoning lets planners simulate infrastructure changes, appraise policy, and anticipate maintenance without committing capital (I) [28,34].",
+        "supports": "Twins let planners appraise policy and simulate infrastructure changes without committing capital."
+      },
+      {
+        "citekey": "lehtola2022digital",
+        "page": "p. 3",
+        "quote": "The current city data strategy perceives the digital twin as primarily a tool for scenario analysis and simulation (Helsinki, 2021b).",
+        "supports": "A city data strategy treats the twin mainly as a tool for scenario analysis and simulation."
+      }
+    ],
+    "reviews": 23,
+    "category": "City-wide policy and strategy simulation",
+    "label": "11",
+    "order": 16,
+    "sub": false
+  },
+  {
+    "n": 22,
+    "title": "Urban greenery and nature-based solutions",
+    "group": "literature",
+    "ref": "Found in 21 reviews; DIN SPEC 91607 Table 7 structure",
+    "file": "uc-22.png",
+    "kg": "kg-22.png",
+    "kg_desc": "A tree or green asset in the twin, linked to its inventory record, canopy and health data, the buildings and stormwater network it serves, the services it provides and the people who use it.",
+    "din_overlap": "DIN SPEC 91607 covers greenery only indirectly: §9.4.6 simulates heat islands, shade and thermal comfort and the unsealing of surfaces and 'sponge city' retention (pp. 81–82), §9.4.2 lists trees only as municipal inventory data (p. 73), §9.4.5 names green spaces as a land use (p. 79), and an 'urban trees' data set appears as an example (p. 37). It has no use case for managing trees and green spaces as assets: tree inventory, health and maintenance, green roofs, nature-based solutions, biodiversity and ecosystem services are left out.",
+    "evidence": [
+      {
+        "citekey": "mohammadi2026recent",
+        "page": "p. 18",
+        "quote": "DTs assist in planning nature-based solutions and restoration of green infrastructure by modeling the spatial distribution of vegetation, urban parks, green corridors, and biodiversity hotspots.",
+        "supports": "Twins model vegetation, parks, corridors and biodiversity hotspots to plan nature-based solutions."
+      },
+      {
+        "citekey": "mrosla2025grows",
+        "page": "p. 5",
+        "quote": "dynamic models are used for single tree characteristic and/or forest monitoring, management, maintenance and ecosystem service estimation",
+        "supports": "Tree models are used for monitoring, management, maintenance and ecosystem service estimation."
+      },
+      {
+        "citekey": "omrany2024application",
+        "page": "p. 13",
+        "quote": "Studies in this category aimed to explore the potential of DT to enhance the monitoring of urban tree health, leading to data-informed strategies for maximising green spaces and mitigating UHI effects.",
+        "supports": "Twins monitor urban tree health to maximise green space and mitigate urban heat."
+      },
+      {
+        "citekey": "mrosla2025grows",
+        "page": "p. 6",
+        "quote": "the usage of semantic city models using the CityGML standard for the modelling, monitoring and validating of green façade and roof solutions",
+        "supports": "CityGML city models are used to model, monitor and validate green facades and roofs."
+      },
+      {
+        "citekey": "therias2023citya",
+        "page": "p. 4175",
+        "quote": "could inform residents’ decision of whether or not to cut down a tree in their neighbourhood, and how to design and maintain their private gardens",
+        "supports": "Twins can show residents the value of trees and gardens before they are cut or designed."
+      },
+      {
+        "citekey": "farghaly2023evolution",
+        "page": "p. 7",
+        "quote": "eco-asset ontology (EA-onto) for eco or natural asset management [62]",
+        "supports": "Ontologies support natural (eco) asset management."
+      }
+    ],
+    "reviews": 21,
+    "category": "Urban greenery, trees and nature-based solutions",
+    "label": "6a",
+    "order": 8,
+    "sub": true
+  },
+  {
+    "n": 23,
+    "title": "Air quality and noise monitoring, exposure mapping and alerts",
+    "group": "literature",
+    "ref": "Found in 37 reviews; DIN SPEC 91607 Table 7 structure",
+    "file": "uc-23.png",
+    "kg": "kg-23.png",
+    "kg_desc": "How a measured or modelled pollutant or noise level is linked to its sources, sensors, weather, buildings, the people exposed and the limit values that trigger action.",
+    "din_overlap": "DIN SPEC 91607 uses air quality only as a worked example of data integration for traffic control: an NO2 measuring point and an air quality index (pp. 33, 35–37), the Figure 13 knowledge graph linking an NO2 and traffic measuring station to the road network (pp. 43–44), Figure 14 traffic control depending on air quality (pp. 44–46), particulate alerts in the capability tables (pp. 54–62), and in 9.4.9 the linking of traffic information with air quality for control measures such as traffic lights (p. 89). It has no air quality or noise use case: no dispersion or noise modelling, no exposure or health assessment and no noise at all, and 9.4.6 covers urban climate (temperature, air exchange) but not pollutants (pp. 81–83).",
+    "evidence": [
+      {
+        "citekey": "omrany2025uptake",
+        "page": "p. 17",
+        "quote": "The UDT model was able to combine realtime measurements with predictive pollution models, allowing urban authorities to manage air quality proactively and make targeted environmental interventions.",
+        "supports": "Real-time measurements combined with pollution models support proactive air quality management."
+      },
+      {
+        "citekey": "mylonas2021digital",
+        "page": "p. 143235",
+        "quote": "the majority of the pollution and environmental monitoring DT applications in the Smart City domain focus on noise and air pollution.",
+        "supports": "Most pollution-monitoring city twins focus on noise and air pollution."
+      },
+      {
+        "citekey": "sacotocabrera2025iot",
+        "page": "p. 21",
+        "quote": "analyze the dispersion of pollution such as particulate matter and nitrogen dioxide, enabling the identification of residential exposure hot-spots and supporting adaptive urban planning.",
+        "supports": "Dispersion modelling with real-time meteorology identifies residential exposure hotspots."
+      },
+      {
+        "citekey": "somanath2024urban",
+        "page": "p. 11",
+        "quote": "The model can be used to predict both 24 h-equivalent noise level and maximum noise level due to the passage of the noisiest vehicle type.",
+        "supports": "Noise models predict equivalent and maximum road-traffic noise levels."
+      },
+      {
+        "citekey": "liu2024systematic",
+        "page": "p. 18",
+        "quote": "The framework provides an overall view of the city on traffic intensity, air quality, noise levels, and urban space and helps municipalities make future decisions based on existing planning schemes.",
+        "supports": "A city twin gives an overview of traffic, air quality and noise to support municipal planning."
+      },
+      {
+        "citekey": "beil2020detailed",
+        "page": "p. 10",
+        "quote": "The combination of air-quality simulation results (particulate matter) with information on areas and spaces frequented by pedestrians can be used for identifying particularly affected places.",
+        "supports": "Combining particulate simulations with pedestrian areas identifies affected places."
+      }
+    ],
+    "reviews": 37,
+    "category": "Air quality, noise and environmental pollution",
+    "label": "12",
+    "order": 17,
+    "sub": false
+  },
+  {
+    "n": 24,
+    "title": "Building operation, maintenance and indoor environment",
+    "group": "literature",
+    "ref": "Found in 48 reviews; DIN SPEC 91607 Table 7 structure",
+    "file": "uc-24.png",
+    "kg": "kg-24.png",
+    "kg_desc": "A portfolio building linked to its spaces, equipment, live BMS and indoor sensor data, maintenance records, occupant feedback and the analytics that turn them into work orders and comfort KPIs.",
+    "din_overlap": "DIN SPEC 91607 has no use case for running buildings: §9.4.3 treats buildings only at the approval stage (pp. 73–76), §9.4.5 limits predictive maintenance to technical infrastructures such as energy, water and ICT networks (p. 79), and §9.4.7 leaves load management and predictive maintenance to the operators' specialist systems (p. 84). §11.3 notes that information requirements can support \"the operational processes of municipal facilities\" and that a finished BIM project yields a building twin that exchanges usage data (p. 105), but no maintenance, indoor environment, comfort or space-use scenario is defined; its only comfort references are outdoor thermal and wind comfort (§9.4.6, p. 81).",
+    "evidence": [
+      {
+        "citekey": "mousavi2024digital",
+        "page": "p. 2607",
+        "quote": "DT can schedule preventive and predictive maintenance tasks [27] by assessing the current state of assets, analysing their behaviour, and predicting the degradation of components",
+        "supports": "Twins schedule preventive and predictive maintenance from asset condition and predicted degradation."
+      },
+      {
+        "citekey": "elghaish2024predictive",
+        "page": "p. 15",
+        "quote": "The authors proposed a preventive maintenance proof of concept for HVAC plants that allows the detection of faults",
+        "supports": "Fault detection in HVAC plants for preventive maintenance."
+      },
+      {
+        "citekey": "zhu2026digital",
+        "page": "p. 13",
+        "quote": "enabling the system to trigger adjustments to discrete velocity levels and temperature setpoints when IAQ parameters exceed pre-defined thresholds",
+        "supports": "Ventilation and setpoints adjusted when indoor air quality thresholds are exceeded."
+      },
+      {
+        "citekey": "piras2024digital",
+        "page": "p. 7",
+        "quote": "DT technology enables facility managers to enhance occupant comfort by controlling and fine-tuning environmental conditions like temperature, air quality, and lighting.",
+        "supports": "Facility managers use twins to manage occupant comfort and indoor air quality."
+      },
+      {
+        "citekey": "dong2026digital",
+        "page": "p. 23",
+        "quote": "Digital twins can track space-use patterns using sensing technologies, enabling decisions that align space supply with actual demand.",
+        "supports": "Space-use tracking to align space supply with demand."
+      },
+      {
+        "citekey": "yan2025common",
+        "page": "p. 6",
+        "quote": "there is a growing trend to extend FM/AM practices from individual assets to portfolios of buildings, infrastructure, and surrounding environments, such as university and commercial campus DTs",
+        "supports": "Facility and asset management twins extend from single buildings to portfolios and campuses."
+      }
+    ],
+    "reviews": 48,
+    "category": "Building operation, maintenance and indoor environment",
+    "label": "13",
+    "order": 18,
+    "sub": false
+  },
+  {
+    "n": 25,
+    "title": "Municipal net zero: corporate and community GHG pathway, tracking and reporting",
+    "group": "netzero",
+    "ref": "Municipal net zero, extended template (2026-12-04)",
+    "file": "uc-25.png",
+    "label": "10",
+    "order": 14,
+    "sub": false
+  },
+  {
+    "n": 26,
+    "title": "Zoning: machine-readable bylaw, compliance checks and rezoning scenarios",
+    "group": "zoning",
+    "ref": "Zoning, extended template (2026-12-14)",
+    "file": "uc-26.png",
+    "label": "3a",
+    "order": 4,
+    "sub": true
+  },
+  {
+    "n": 16,
+    "title": "Blank use case template",
+    "group": "blank",
+    "ref": "DIN SPEC 91607, Table 7, pp. 68–69, + 9 extended criteria",
+    "file": "uc-16.png",
+    "label": "+"
+  }
+]
